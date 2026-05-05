@@ -135,10 +135,3 @@ After completing this project, students will understand:
 ✅ Structure of compiler front-end systems
 
 
-Author
-
-Eniya V
-
- License
-
-This project is intended for academic and educational purposes.
